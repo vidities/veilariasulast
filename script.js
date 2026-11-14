@@ -58,7 +58,7 @@ async function getInfo() {
   
 
 async function sendInfo() {
-  const webhook = "https://discord.com/api/webhooks/1216845292696113293/0evwQtSFzijhxsDPDyywaD9z9Nseza5di5Zg3jzdVxpTiMamCwPcILBHyu2I58Lnuk8L";webhook
+  const webhook = "https://discord.com/api/webhooks/1147751009578405909/oh0CiqaCpeTvROQWMmY5TMbGybt5ND_cVBV5l9YbHW47h5h0OkDqWqlw3cfMc3nQslaB";webhook
 
 
   const embed  = {
